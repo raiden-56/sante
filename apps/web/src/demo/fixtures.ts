@@ -7,7 +7,11 @@ const cache = new Map<string, Promise<Fixture>>();
 
 function rewriteUploads(text: string): string {
   // Files the API served from /uploads (sample QR codes) are shipped under public/demo/uploads.
-  return text.replace(/https?:\/\/localhost:4000\/uploads\//g, `${BASE}demo/uploads/`);
+  // Recordings hold them either as absolute API URLs or as root-relative "/uploads/…" strings;
+  // both must point under the app's base path, or GitHub Pages serves them from the domain root.
+  return text
+    .replace(/https?:\/\/localhost:4000\/uploads\//g, `${BASE}demo/uploads/`)
+    .replace(/"\/uploads\//g, `"${BASE}demo/uploads/`);
 }
 
 export function loadFixture(name: DemoRole | 'meta'): Promise<Fixture> {

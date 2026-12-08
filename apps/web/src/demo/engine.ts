@@ -121,12 +121,44 @@ interface ProductMeta {
 const offers = new Map<string, { offer: OfferDTO; product: ProductMeta }>();
 const sourceNames = new Map<string, string>();
 const merchants = new Map<string, PaymentDTO['merchant']>();
+/** SKU, barcode and bin per variant, from recorded catalogue variants and warehouse inventory rows. */
+const variantInfo = new Map<string, { sku?: string; barcode?: string | null; binLocation?: string | null }>();
+
+function noteVariant(id: unknown, info: { sku?: unknown; barcode?: unknown; binLocation?: unknown }) {
+  if (typeof id !== 'string') return;
+  const cur = variantInfo.get(id) ?? {};
+  if (typeof info.sku === 'string') cur.sku = info.sku;
+  if (typeof info.barcode === 'string') cur.barcode = info.barcode;
+  if (typeof info.binLocation === 'string') cur.binLocation = info.binLocation;
+  variantInfo.set(id, cur);
+}
+
+/** Same aisle-rack-shelf format as the seed's bins, for variants whose inventory row was not recorded. */
+function standInBin(variantId: string): string {
+  let h = 0;
+  for (const c of variantId) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const i = h % 144;
+  return `${String.fromCharCode(65 + Math.floor(i / 24))}1-${String((Math.floor(i / 4) % 6) + 1).padStart(2, '0')}-${(i % 4) + 1}`;
+}
+
+function pickLine<T extends { variantId: string }>(i: T) {
+  const info = variantInfo.get(i.variantId);
+  return {
+    ...i,
+    sku: info?.sku ?? i.variantId.slice(0, 8),
+    barcode: info?.barcode ?? null,
+    binLocation: info?.binLocation ?? standInBin(i.variantId),
+  };
+}
 
 export function indexFixture(fixture: Record<string, unknown>) {
   const visit = (v: unknown) => {
     if (!v || typeof v !== 'object') return;
     if (Array.isArray(v)) return v.forEach(visit);
     const o = v as Record<string, unknown>;
+    // warehouse inventory rows carry variantId + sku/barcode/bin; product details carry variants[] with sku
+    if (typeof o.variantId === 'string' && ('sku' in o || 'binLocation' in o)) noteVariant(o.variantId, o);
+    if (Array.isArray(o.variants)) for (const pv of o.variants as Record<string, unknown>[]) if (pv && 'sku' in pv) noteVariant(pv.id, pv);
     if (typeof o.slug === 'string' && typeof o.name === 'string' && ('offer' in o || 'offers' in o)) {
       const product: ProductMeta = {
         productId: String(o.id),
@@ -533,7 +565,7 @@ export function handle(method: string, path: string, params: Map<string, string>
         ...summary(o),
         acceptedAt: o.detail.timeline.find((t) => t.status === 'ACCEPTED')?.at ?? null,
         unitCount: o.detail.items.reduce((s, i) => s + i.quantity, 0),
-        items: o.detail.items.map((i) => ({ ...i, sku: i.variantId.slice(0, 8), barcode: null, binLocation: null })),
+        items: o.detail.items.map(pickLine),
       }));
     const base = (recorded() as { data?: unknown[] } | undefined)?.data ?? [];
     return ok([...rows, ...base]);
