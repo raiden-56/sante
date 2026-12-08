@@ -1,0 +1,1 @@
+import{r as e}from"./react-LV3D375n.js";const r=e.createContext(null);function n(){const t=e.useContext(r);if(!t)throw new Error("useCurrentShop must be used inside RetailerLayout");return t}const s="retailer:shop";export{r as C,s as S,n as u};
