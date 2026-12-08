@@ -1,0 +1,24 @@
+{
+  "name": "santhe",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SANTHE – multi-vendor quick commerce platform for Gadag district",
+  "packageManager": "pnpm@11.18.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter @santhe/api --filter @santhe/web dev",
+    "dev:api": "pnpm --filter @santhe/api dev",
+    "dev:web": "pnpm --filter @santhe/web dev",
+    "build": "pnpm --filter @santhe/shared build && pnpm --filter @santhe/api build && pnpm --filter @santhe/web build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "db:migrate": "pnpm --filter @santhe/api db:migrate",
+    "db:seed": "pnpm --filter @santhe/api db:seed",
+    "db:reset": "pnpm --filter @santhe/api db:reset",
+    "db:local": "pnpm --filter @santhe/api db:local",
+    "demo": "pnpm --filter @santhe/api db:deploy && pnpm db:seed",
+    "build:demo": "pnpm --filter @santhe/web build:demo"
+  }
+}

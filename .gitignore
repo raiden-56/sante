@@ -1,0 +1,18 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+apps/api/uploads/*
+!apps/api/uploads/.gitkeep
+coverage
+*.log
+.DS_Store
+dev-dist
+
+# Embedded development database (pnpm db:local)
+apps/api/.local-db
+!apps/web/.env.demo
+
+# Local editor / assistant settings
+.claude/

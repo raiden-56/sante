@@ -1,0 +1,744 @@
+[
+  {
+    "slug": "aa-batteries",
+    "imageUrl": "https://images.pexels.com/photos/6015268/pexels-photo-6015268.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-black-and-yellow-batteries-6015268/",
+    "match": "representative",
+    "note": "Three generic black-and-yellow alkaline cylindrical batteries on a white surface (AA-style; check for any brand marking)"
+  },
+  {
+    "slug": "adhesive-bandages",
+    "imageUrl": "https://images.pexels.com/photos/7722833/pexels-photo-7722833.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/brown-band-aids-on-blue-surface-7722833/",
+    "match": "exact",
+    "note": "Four tan adhesive bandages laid on a light blue background"
+  },
+  {
+    "slug": "agarbatti-sandal",
+    "imageUrl": "https://images.pexels.com/photos/1312755/pexels-photo-1312755.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-lighted-incense-sticks-1312755/",
+    "match": "representative",
+    "note": "Close-up of lit incense sticks with smoke (not sandal-specific)"
+  },
+  {
+    "slug": "antiseptic-liquid",
+    "imageUrl": "https://images.pexels.com/photos/5146554/pexels-photo-5146554.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bandage-and-disinfectant-5146554/",
+    "match": "representative",
+    "note": "First-aid flat lay with disinfectant bottles, bandages and scissors on a dark surface"
+  },
+  {
+    "slug": "avalakki-poha",
+    "imageUrl": "https://images.pexels.com/photos/30769669/pexels-photo-30769669.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/traditional-indian-poha-breakfast-dish-30769669/",
+    "match": "representative",
+    "note": "Plate of cooked Indian poha with peanuts and herbs (not raw thick poha)"
+  },
+  {
+    "slug": "baby-diapers-m",
+    "imageUrl": "https://images.pexels.com/photos/6849259/pexels-photo-6849259.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/baby-diapers-on-a-basket-6849259/",
+    "match": "exact",
+    "note": "Neatly arranged baby diapers in a woven basket"
+  },
+  {
+    "slug": "baby-soap",
+    "imageUrl": "https://images.pexels.com/photos/9475427/pexels-photo-9475427.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/two-bar-soaps-against-white-background-9475427/",
+    "match": "representative",
+    "note": "Two plain soap bars stacked on a tray, white background (generic soap)"
+  },
+  {
+    "slug": "baby-wipes",
+    "imageUrl": "https://images.pexels.com/photos/9771341/pexels-photo-9771341.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-wet-wipes-9771341/",
+    "match": "exact",
+    "note": "Wet wipes package on a blue surface (package may carry printed branding)"
+  },
+  {
+    "slug": "ball-pens-blue",
+    "imageUrl": "https://images.pexels.com/photos/5412126/pexels-photo-5412126.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/ball-pens-in-various-colors-on-a-folded-paper-5412126/",
+    "match": "representative",
+    "note": "Ballpoint pens in various colours on folded paper (not all blue)"
+  },
+  {
+    "slug": "banana-chips",
+    "imageUrl": "https://images.pexels.com/photos/30622220/pexels-photo-30622220.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/south-indian-banana-chips-in-black-bowl-30622220/",
+    "match": "exact",
+    "note": "Bowl of South Indian banana chips with curry leaves"
+  },
+  {
+    "slug": "besan",
+    "imageUrl": "https://images.pexels.com/photos/2522610/pexels-photo-2522610.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bowl-of-flour-2522610/",
+    "match": "representative",
+    "note": "Bowl of flour on a kitchen counter with eggs and cucumber (generic flour, not specifically gram flour)"
+  },
+  {
+    "slug": "bili-jola",
+    "imageUrl": "https://images.pexels.com/photos/13867829/pexels-photo-13867829.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/great-millet-grains-close-up-photo-13867829/",
+    "match": "representative",
+    "note": "Great millet (sorghum/jowar) heads in an Indian field, not cleaned grain"
+  },
+  {
+    "slug": "bombay-rava",
+    "imageUrl": "https://images.pexels.com/photos/6086003/pexels-photo-6086003.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/grinded-korn-kernels-in-close-up-shot-6086003/",
+    "match": "representative",
+    "note": "Close-up of coarse yellow corn grits; resembles semolina texture but is not wheat rava"
+  },
+  {
+    "slug": "brinjal",
+    "imageUrl": "https://images.pexels.com/photos/6316543/pexels-photo-6316543.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-eggplants-6316543/",
+    "match": "exact",
+    "note": "Close-up of glossy purple eggplants (brinjal)"
+  },
+  {
+    "slug": "brown-bread",
+    "imageUrl": "https://images.pexels.com/photos/10672638/pexels-photo-10672638.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-close-up-shot-of-a-sliced-loaf-10672638/",
+    "match": "exact",
+    "note": "Sliced whole-wheat loaf in a wicker basket on a wooden table"
+  },
+  {
+    "slug": "byadgi-chilli-powder",
+    "imageUrl": "https://images.pexels.com/photos/33440710/pexels-photo-33440710.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/rich-red-chili-powder-in-white-bowl-33440710/",
+    "match": "representative",
+    "note": "Red chilli powder in a white bowl with dried red chillies (generic, not Byadgi-specific)"
+  },
+  {
+    "slug": "camphor",
+    "imageUrl": "https://images.pexels.com/photos/7685644/pexels-photo-7685644.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-close-up-of-a-puja-thali-set-7685644/",
+    "match": "representative",
+    "note": "Close-up of a puja thali with traditional ritual items; camphor itself not clearly shown"
+  },
+  {
+    "slug": "carrot",
+    "imageUrl": "https://images.pexels.com/photos/1306559/pexels-photo-1306559.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-photography-of-orange-carrots-1306559/",
+    "match": "exact",
+    "note": "Fresh orange carrots with greens on a wooden surface"
+  },
+  {
+    "slug": "chana-dal",
+    "imageUrl": "https://images.pexels.com/photos/16599820/pexels-photo-16599820.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/yellow-split-beans-16599820/",
+    "match": "representative",
+    "note": "Close-up of dried yellow split pulses (described as split peas; visually close to chana dal)"
+  },
+  {
+    "slug": "clay-diyas",
+    "imageUrl": "https://images.pexels.com/photos/40484027/pexels-photo-40484027.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/pile-of-traditional-clay-diyas-for-festive-decor-40484027/",
+    "match": "exact",
+    "note": "Stacked traditional unlit clay diyas"
+  },
+  {
+    "slug": "coconut-hair-oil",
+    "imageUrl": "https://images.pexels.com/photos/7953254/pexels-photo-7953254.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/photo-of-a-bottle-with-coconut-oil-7953254/",
+    "match": "exact",
+    "note": "Bottle of coconut oil beside a coconut half and white flowers"
+  },
+  {
+    "slug": "coriander-leaves",
+    "imageUrl": "https://images.pexels.com/photos/3866618/pexels-photo-3866618.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/green-coriander-leaves-3866618/",
+    "match": "exact",
+    "note": "Close-up of fresh green coriander leaves"
+  },
+  {
+    "slug": "coriander-powder",
+    "imageUrl": "https://images.pexels.com/photos/10487771/pexels-photo-10487771.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/coriander-seeds-10487771/",
+    "match": "representative",
+    "note": "Coriander seeds in a wooden spoon (whole seeds, not powder)"
+  },
+  {
+    "slug": "cotton-wicks",
+    "imageUrl": "https://images.pexels.com/photos/13689170/pexels-photo-13689170.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/lighted-diya-in-close-up-shot-13689170/",
+    "match": "representative",
+    "note": "Lit clay diyas with burning wicks on a railing (wicks in use, not a pack of cotton battis)"
+  },
+  {
+    "slug": "cow-ghee",
+    "imageUrl": "https://images.pexels.com/photos/7965943/pexels-photo-7965943.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-a-creamy-butter-on-a-wooden-plate-7965943/",
+    "match": "representative",
+    "note": "Creamy butter on a wooden plate; no true ghee photo found on Pexels"
+  },
+  {
+    "slug": "ctc-tea",
+    "imageUrl": "https://images.pexels.com/photos/35797059/pexels-photo-35797059.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-loose-black-tea-leaves-on-spoon-35797059/",
+    "match": "representative",
+    "note": "Loose black tea leaves on a spoon (leaf tea, not CTC granules)"
+  },
+  {
+    "slug": "cucumber",
+    "imageUrl": "https://images.pexels.com/photos/39835290/pexels-photo-39835290.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/fresh-cucumbers-on-a-neutral-surface-39835290/",
+    "match": "exact",
+    "note": "Whole and sliced fresh cucumbers on a neutral background"
+  },
+  {
+    "slug": "detergent-powder",
+    "imageUrl": "https://images.pexels.com/photos/5591581/pexels-photo-5591581.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-person-pouring-detergent-in-a-washing-machine-5591581/",
+    "match": "representative",
+    "note": "Close-up of hands pouring detergent into a front-loading washing machine"
+  },
+  {
+    "slug": "digital-thermometer",
+    "imageUrl": "https://images.pexels.com/photos/7722669/pexels-photo-7722669.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-white-blue-digital-thermometer-7722669/",
+    "match": "exact",
+    "note": "White and blue digital thermometer on a light blue background"
+  },
+  {
+    "slug": "dishwash-bar",
+    "imageUrl": "https://images.pexels.com/photos/7814880/pexels-photo-7814880.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/soap-bars-and-a-sponge-with-yellow-background-7814880/",
+    "match": "representative",
+    "note": "Soap bars with a yellow sponge and foam on a yellow background"
+  },
+  {
+    "slug": "drinking-water",
+    "imageUrl": "https://images.pexels.com/photos/11860562/pexels-photo-11860562.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-water-bottles-11860562/",
+    "match": "exact",
+    "note": "Clear plastic water bottles with blue caps on a blue background"
+  },
+  {
+    "slug": "drumstick",
+    "imageUrl": "https://images.pexels.com/photos/4884811/pexels-photo-4884811.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/wet-leaves-of-fresh-drumstick-tree-growing-in-garden-4884811/",
+    "match": "representative",
+    "note": "Wet moringa (drumstick tree) leaves; no photo of drumstick pods found on Pexels"
+  },
+  {
+    "slug": "farm-eggs",
+    "imageUrl": "https://images.pexels.com/photos/4184073/pexels-photo-4184073.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-pile-of-brown-eggs-in-a-bowl-4184073/",
+    "match": "exact",
+    "note": "Brown eggs piled in a white bowl, top-down"
+  },
+  {
+    "slug": "fast-charger-20w",
+    "imageUrl": "https://images.pexels.com/photos/36012993/pexels-photo-36012993.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-white-usb-charger-and-cable-36012993/",
+    "match": "representative",
+    "note": "White USB wall charger with cable on a wooden surface (generic charger)"
+  },
+  {
+    "slug": "filter-coffee-powder",
+    "imageUrl": "https://images.pexels.com/photos/333524/pexels-photo-333524.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/coffee-powder-333524/",
+    "match": "representative",
+    "note": "Ground coffee in a portafilter next to a blue cup (generic ground coffee)"
+  },
+  {
+    "slug": "floor-cleaner-neem",
+    "imageUrl": "https://images.pexels.com/photos/5217898/pexels-photo-5217898.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bottle-of-cleaning-product-on-table-5217898/",
+    "match": "representative",
+    "note": "Unbranded yellow plastic cleaning-liquid bottle on a white surface"
+  },
+  {
+    "slug": "forest-honey",
+    "imageUrl": "https://images.pexels.com/photos/5634212/pexels-photo-5634212.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/clear-glass-jar-filled-with-honey-5634212/",
+    "match": "exact",
+    "note": "Golden honey in a glass jar with a wooden dipper"
+  },
+  {
+    "slug": "fresh-curd",
+    "imageUrl": "https://images.pexels.com/photos/10809258/pexels-photo-10809258.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/white-ceramic-bowl-filled-with-yogurt-10809258/",
+    "match": "exact",
+    "note": "Thick plain yogurt (curd) in a white ceramic bowl"
+  },
+  {
+    "slug": "fresh-khova",
+    "imageUrl": "https://images.pexels.com/photos/11281296/pexels-photo-11281296.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/photo-of-a-cottage-cheese-on-a-white-plate-11281296/",
+    "match": "representative",
+    "note": "Crumbly fresh cottage cheese on a white plate; stands in for khova (milk solids)"
+  },
+  {
+    "slug": "garbage-bags",
+    "imageUrl": "https://images.pexels.com/photos/7141072/pexels-photo-7141072.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/garbage-bags-on-grass-7141072/",
+    "match": "representative",
+    "note": "Two filled black garbage bags on grass outdoors"
+  },
+  {
+    "slug": "geometry-box",
+    "imageUrl": "https://images.pexels.com/photos/5477708/pexels-photo-5477708.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/box-with-drawing-compass-against-a-white-background-5477708/",
+    "match": "exact",
+    "note": "Drawing-instrument box with compasses on a white background"
+  },
+  {
+    "slug": "girmit-mix",
+    "imageUrl": "https://images.pexels.com/photos/35213277/pexels-photo-35213277.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/delicious-indian-bhel-puri-snack-in-bowl-35213277/",
+    "match": "representative",
+    "note": "Bhel puri puffed-rice snack mix in a white bowl"
+  },
+  {
+    "slug": "grass-broom",
+    "imageUrl": "https://images.pexels.com/photos/8395296/pexels-photo-8395296.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/display-of-handmade-straw-brooms-8395296/",
+    "match": "representative",
+    "note": "Handmade straw/grass brooms stacked for sale"
+  },
+  {
+    "slug": "green-chilli",
+    "imageUrl": "https://images.pexels.com/photos/5336210/pexels-photo-5336210.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-green-chiles-5336210/",
+    "match": "exact",
+    "note": "Close-up of fresh green chillies"
+  },
+  {
+    "slug": "groundnut-oil-cold-pressed",
+    "imageUrl": "https://images.pexels.com/photos/12284682/pexels-photo-12284682.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/clear-plastic-bottles-with-yellow-liquid-12284682/",
+    "match": "representative",
+    "note": "Two large plastic bottles of golden cooking oil on a yellow surface (oil type not specified)"
+  },
+  {
+    "slug": "guava",
+    "imageUrl": "https://images.pexels.com/photos/39852870/pexels-photo-39852870.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-fresh-green-guavas-on-wooden-surface-39852870/",
+    "match": "exact",
+    "note": "Two ripe green guavas on a wooden surface"
+  },
+  {
+    "slug": "handloom-bedsheet",
+    "imageUrl": "https://images.pexels.com/photos/7765000/pexels-photo-7765000.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/white-and-blue-checkered-bedsheet-7765000/",
+    "match": "representative",
+    "note": "Bed made up with a white-and-blue checked bedsheet"
+  },
+  {
+    "slug": "handloom-cotton-towel",
+    "imageUrl": "https://images.pexels.com/photos/7755656/pexels-photo-7755656.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/stack-of-colored-towels-7755656/",
+    "match": "representative",
+    "note": "Rolled towels in bright colours on shelves"
+  },
+  {
+    "slug": "herbal-toothpaste",
+    "imageUrl": "https://images.pexels.com/photos/8192201/pexels-photo-8192201.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-toothbrush-and-toothpaste-on-a-white-background-8192201/",
+    "match": "representative",
+    "note": "Toothbrush with purple toothpaste squeezed into a heart, white background"
+  },
+  {
+    "slug": "hurigadale",
+    "imageUrl": "https://images.pexels.com/photos/10111952/pexels-photo-10111952.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-roasted-chickpeas-10111952/",
+    "match": "exact",
+    "note": "Macro shot of roasted chickpeas (roasted chana)"
+  },
+  {
+    "slug": "idli-rice",
+    "imageUrl": "https://images.pexels.com/photos/36008677/pexels-photo-36008677.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-uncooked-white-rice-grains-36008677/",
+    "match": "representative",
+    "note": "Close-up of uncooked white rice grains (generic rice)"
+  },
+  {
+    "slug": "iodised-salt",
+    "imageUrl": "https://images.pexels.com/photos/27545910/pexels-photo-27545910.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-salt-shaker-on-a-white-surface-27545910/",
+    "match": "representative",
+    "note": "Glass salt shaker of fine table salt on a plain white background"
+  },
+  {
+    "slug": "jaggery",
+    "imageUrl": "https://images.pexels.com/photos/37863445/pexels-photo-37863445.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/rustic-mexican-market-piloncillo-display-37863445/",
+    "match": "representative",
+    "note": "Stacked piloncillo cones (unrefined cane sugar, jaggery-like) at a market"
+  },
+  {
+    "slug": "jeera",
+    "imageUrl": "https://images.pexels.com/photos/40347172/pexels-photo-40347172.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-cumin-seeds-essential-indian-spice-40347172/",
+    "match": "exact",
+    "note": "Close-up of whole cumin seeds."
+  },
+  {
+    "slug": "jolada-hittu",
+    "imageUrl": "https://images.pexels.com/photos/36617918/pexels-photo-36617918.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bowl-of-flour-on-wooden-table-with-spoon-36617918/",
+    "match": "representative",
+    "note": "Bowl of flour with spoon on wooden table (no jowar-specific flour photo on Pexels)."
+  },
+  {
+    "slug": "jolada-rotti",
+    "imageUrl": "https://images.pexels.com/photos/13084520/pexels-photo-13084520.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/tortilla-on-a-black-plate-13084520/",
+    "match": "representative",
+    "note": "Freshly cooked roti/flatbread on a hot griddle (generic Indian flatbread, not specifically jowar)."
+  },
+  {
+    "slug": "khara-mixture",
+    "imageUrl": "https://images.pexels.com/photos/9557672/pexels-photo-9557672.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/noodles-mixture-and-drinks-in-a-restaurant-9557672/",
+    "match": "exact",
+    "note": "South Indian savoury snack mixture served with drinks."
+  },
+  {
+    "slug": "khova-peda",
+    "imageUrl": "https://images.pexels.com/photos/9672994/pexels-photo-9672994.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-tray-of-badhusa-bread-9672994/",
+    "match": "representative",
+    "note": "Tray of assorted traditional Indian sweets (no peda-specific photo found)."
+  },
+  {
+    "slug": "kodubale",
+    "imageUrl": "https://images.pexels.com/photos/12865863/pexels-photo-12865863.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-baking-on-tray-12865863/",
+    "match": "representative",
+    "note": "Crunchy Indian murukku-style fried snack on a wooden board (closest to kodubale rings)."
+  },
+  {
+    "slug": "kumkum-arishina",
+    "imageUrl": "https://images.pexels.com/photos/6808985/pexels-photo-6808985.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bowls-of-chili-and-turmeric-powders-6808985/",
+    "match": "representative",
+    "note": "Bowls of red and yellow powders (actually chili and turmeric) resembling kumkum and arishina."
+  },
+  {
+    "slug": "ladies-finger",
+    "imageUrl": "https://images.pexels.com/photos/39490206/pexels-photo-39490206.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/fresh-green-okra-pods-close-up-39490206/",
+    "match": "exact",
+    "note": "Close-up of fresh green okra pods."
+  },
+  {
+    "slug": "led-bulb-9w",
+    "imageUrl": "https://images.pexels.com/photos/3946250/pexels-photo-3946250.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/white-light-bulbs-on-yellow-surface-3946250/",
+    "match": "exact",
+    "note": "Two white LED bulbs on a yellow background."
+  },
+  {
+    "slug": "lemon",
+    "imageUrl": "https://images.pexels.com/photos/4090363/pexels-photo-4090363.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/lemons-on-a-ceramic-plate-4090363/",
+    "match": "exact",
+    "note": "Top-down view of lemons with green leaves on light wood."
+  },
+  {
+    "slug": "long-notebook",
+    "imageUrl": "https://images.pexels.com/photos/5861185/pexels-photo-5861185.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/spiral-notebook-with-black-lines-in-close-up-photography-5861185/",
+    "match": "representative",
+    "note": "Open spiral-bound ruled notebook close-up (not an Indian long notebook)."
+  },
+  {
+    "slug": "malai-paneer",
+    "imageUrl": "https://images.pexels.com/photos/20395267/pexels-photo-20395267.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-dish-with-green-sauce-on-the-side-20395267/",
+    "match": "representative",
+    "note": "Plate of paneer tikka cubes with mint chutney (no raw paneer block photo on Pexels)."
+  },
+  {
+    "slug": "mandakki",
+    "imageUrl": "https://images.pexels.com/photos/5987867/pexels-photo-5987867.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-pile-of-puffed-rice-5987867/",
+    "match": "exact",
+    "note": "Close-up pile of puffed rice."
+  },
+  {
+    "slug": "mango-drink",
+    "imageUrl": "https://images.pexels.com/photos/5817621/pexels-photo-5817621.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/yellow-juice-in-clear-drinking-glass-5817621/",
+    "match": "exact",
+    "note": "Glass of mango juice garnished with mango slices."
+  },
+  {
+    "slug": "marigold-flowers",
+    "imageUrl": "https://images.pexels.com/photos/35124359/pexels-photo-35124359.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bright-orange-marigold-garlands-in-close-up-35124359/",
+    "match": "exact",
+    "note": "Close-up of bright orange marigold flower garlands."
+  },
+  {
+    "slug": "masala-majjige",
+    "imageUrl": "https://images.pexels.com/photos/8489749/pexels-photo-8489749.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/people-holding-glasses-of-buttermilk-8489749/",
+    "match": "exact",
+    "note": "Two hands holding traditional Indian buttermilk in steel tumblers (hands only)."
+  },
+  {
+    "slug": "masala-soda",
+    "imageUrl": "https://images.pexels.com/photos/4045205/pexels-photo-4045205.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/photograph-of-a-glass-with-soda-water-4045205/",
+    "match": "representative",
+    "note": "Tall glass of lime soda with ice and citrus."
+  },
+  {
+    "slug": "methi-leaves",
+    "imageUrl": "https://images.pexels.com/photos/16731602/pexels-photo-16731602.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-green-leaves-16731602/",
+    "match": "representative",
+    "note": "Bundled fresh leafy greens (spinach-like; no fresh methi leaves photo on Pexels)."
+  },
+  {
+    "slug": "milk-rusk",
+    "imageUrl": "https://images.pexels.com/photos/27643179/pexels-photo-27643179.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/tea-time-27643179/",
+    "match": "exact",
+    "note": "Indian tea-time spread with rusks, tea and namkeen."
+  },
+  {
+    "slug": "moong-dal",
+    "imageUrl": "https://images.pexels.com/photos/28110938/pexels-photo-28110938.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/dhole-dal-28110938/",
+    "match": "exact",
+    "note": "Raw yellow split lentils (dal) in bulk."
+  },
+  {
+    "slug": "nankhatai",
+    "imageUrl": "https://images.pexels.com/photos/14757522/pexels-photo-14757522.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/still-life-with-biscuits-on-wood-14757522/",
+    "match": "representative",
+    "note": "Stacked round shortbread cookies on rustic wood."
+  },
+  {
+    "slug": "neem-bath-soap",
+    "imageUrl": "https://images.pexels.com/photos/4202469/pexels-photo-4202469.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/soaps-on-marble-surface-4202469/",
+    "match": "representative",
+    "note": "White and green bar soaps on a marble surface."
+  },
+  {
+    "slug": "onion",
+    "imageUrl": "https://images.pexels.com/photos/13982567/pexels-photo-13982567.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-onions-on-wooden-chopping-board-13982567/",
+    "match": "exact",
+    "note": "Fresh red onions on a wooden chopping board."
+  },
+  {
+    "slug": "ors-sachets",
+    "imageUrl": "https://images.pexels.com/photos/13111768/pexels-photo-13111768.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/person-putting-sugar-in-water-13111768/",
+    "match": "representative",
+    "note": "Spoonful of white powder being stirred into a glass of water (ORS-style rehydration)."
+  },
+  {
+    "slug": "plum-cake",
+    "imageUrl": "https://images.pexels.com/photos/35011685/pexels-photo-35011685.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/festive-christmas-fruitcake-with-decorations-35011685/",
+    "match": "exact",
+    "note": "Traditional Christmas fruitcake (Indian-style plum cake) with festive decorations."
+  },
+  {
+    "slug": "pomegranate-bhagwa",
+    "imageUrl": "https://images.pexels.com/photos/12148143/pexels-photo-12148143.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-pomegranates-on-a-wooden-table-12148143/",
+    "match": "exact",
+    "note": "Fresh pomegranate with scattered seeds on a rustic wooden surface."
+  },
+  {
+    "slug": "pooja-coconut",
+    "imageUrl": "https://images.pexels.com/photos/6139051/pexels-photo-6139051.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-stacked-seeds-6139051/",
+    "match": "exact",
+    "note": "Pile of dry brown coconuts on a white background."
+  },
+  {
+    "slug": "potato",
+    "imageUrl": "https://images.pexels.com/photos/7774212/pexels-photo-7774212.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-potatoes-on-wooden-surface-7774212/",
+    "match": "exact",
+    "note": "Fresh raw potatoes on a wooden surface."
+  },
+  {
+    "slug": "ragi",
+    "imageUrl": "https://images.pexels.com/photos/18275951/pexels-photo-18275951.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/abundance-of-raw-corn-18275951/",
+    "match": "representative",
+    "note": "Close-up of mixed raw millet seeds (no finger-millet-specific photo found)."
+  },
+  {
+    "slug": "rice-chakli",
+    "imageUrl": "https://images.pexels.com/photos/7496245/pexels-photo-7496245.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/basket-full-of-chakli-snack-7496245/",
+    "match": "exact",
+    "note": "Crispy Indian chakli spirals in a basket."
+  },
+  {
+    "slug": "safflower-oil",
+    "imageUrl": "https://images.pexels.com/photos/12284682/pexels-photo-12284682.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/clear-plastic-bottles-with-yellow-liquid-12284682/",
+    "match": "representative",
+    "note": "Two large plastic bottles of cooking oil on a yellow surface (generic oil)."
+  },
+  {
+    "slug": "sajje",
+    "imageUrl": "https://images.pexels.com/photos/16977456/pexels-photo-16977456.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-pearl-millet-16977456/",
+    "match": "representative",
+    "note": "Close-up of a pearl millet (bajra) grain head growing in a field."
+  },
+  {
+    "slug": "sambar-powder",
+    "imageUrl": "https://images.pexels.com/photos/7925765/pexels-photo-7925765.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/yellow-powder-in-glass-cup-7925765/",
+    "match": "exact",
+    "note": "Sambar powder in a glass cup in a rustic setting."
+  },
+  {
+    "slug": "sandwich-bread",
+    "imageUrl": "https://images.pexels.com/photos/8599590/pexels-photo-8599590.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-slices-of-bread-8599590/",
+    "match": "exact",
+    "note": "Neatly sliced loaf of white bread on a marble background."
+  },
+  {
+    "slug": "sapota",
+    "imageUrl": "https://images.pexels.com/photos/3942502/pexels-photo-3942502.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/brown-round-fruits-on-a-basket-3942502/",
+    "match": "exact",
+    "note": "Ripe sapodillas (chikoo) in a wicker basket on white."
+  },
+  {
+    "slug": "shenga-chutney-pudi",
+    "imageUrl": "https://images.pexels.com/photos/9011297/pexels-photo-9011297.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/cooked-food-in-white-ceramic-bowl-9011297/",
+    "match": "representative",
+    "note": "Homemade Indian peanut chutney with spices in a white bowl (wet chutney, not dry powder)."
+  },
+  {
+    "slug": "shenga-holige",
+    "imageUrl": "https://images.pexels.com/photos/7837973/pexels-photo-7837973.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-food-on-brown-plate-7837973/",
+    "match": "representative",
+    "note": "Traditional Indian flatbread served on banana leaves (holige/obbattu-like)."
+  },
+  {
+    "slug": "shikakai-shampoo",
+    "imageUrl": "https://images.pexels.com/photos/18186006/pexels-photo-18186006.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/containers-of-herbal-shampoo-standing-on-a-table-18186006/",
+    "match": "representative",
+    "note": "Herbal shampoo and hair oil bottles on a leafy background."
+  },
+  {
+    "slug": "shimla-apple",
+    "imageUrl": "https://images.pexels.com/photos/14833258/pexels-photo-14833258.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/fresh-red-apples-in-a-bowl-14833258/",
+    "match": "exact",
+    "note": "Bowl of fresh red apples on a rustic wooden table."
+  },
+  {
+    "slug": "sona-masoori-rice",
+    "imageUrl": "https://images.pexels.com/photos/31555431/pexels-photo-31555431.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-of-white-rice-in-ceramic-bowl-31555431/",
+    "match": "exact",
+    "note": "Uncooked white rice in a speckled ceramic bowl (variety not identifiable)."
+  },
+  {
+    "slug": "sugar",
+    "imageUrl": "https://images.pexels.com/photos/11477544/pexels-photo-11477544.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-spoonful-of-sugar-11477544/",
+    "match": "exact",
+    "note": "White granulated sugar in a glass jar with a spoon."
+  },
+  {
+    "slug": "sunflower-oil",
+    "imageUrl": "https://images.pexels.com/photos/31275834/pexels-photo-31275834.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/golden-olive-and-sunflower-oils-in-glass-bottles-31275834/",
+    "match": "exact",
+    "note": "Sunflower and olive oils in glass bottles."
+  },
+  {
+    "slug": "table-butter",
+    "imageUrl": "https://images.pexels.com/photos/8188934/pexels-photo-8188934.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/butter-knife-beside-a-block-of-butter-8188934/",
+    "match": "exact",
+    "note": "Block of butter on a plate with a wooden knife."
+  },
+  {
+    "slug": "tender-coconut",
+    "imageUrl": "https://images.pexels.com/photos/31448641/pexels-photo-31448641.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/fresh-green-tender-coconuts-in-abundance-31448641/",
+    "match": "exact",
+    "note": "Pile of fresh green tender coconuts (India)."
+  },
+  {
+    "slug": "tomato-local",
+    "imageUrl": "https://images.pexels.com/photos/29479888/pexels-photo-29479888.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/fresh-red-tomatoes-bounty-in-coimbatore-market-29479888/",
+    "match": "exact",
+    "note": "Fresh red tomatoes at a market in Coimbatore, India."
+  },
+  {
+    "slug": "toned-milk",
+    "imageUrl": "https://images.pexels.com/photos/4324359/pexels-photo-4324359.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/a-glass-of-milk-on-a-white-surface-4324359/",
+    "match": "exact",
+    "note": "Frothy glass of milk on a white surface."
+  },
+  {
+    "slug": "toor-dal",
+    "imageUrl": "https://images.pexels.com/photos/16599820/pexels-photo-16599820.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/yellow-split-beans-16599820/",
+    "match": "representative",
+    "note": "Dried yellow split peas/dal close-up (looks like toor dal)."
+  },
+  {
+    "slug": "turmeric-powder",
+    "imageUrl": "https://images.pexels.com/photos/6104651/pexels-photo-6104651.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-turmeric-powder-6104651/",
+    "match": "exact",
+    "note": "Close-up of vibrant yellow turmeric powder."
+  },
+  {
+    "slug": "urad-dal",
+    "imageUrl": "https://images.pexels.com/photos/4224259/pexels-photo-4224259.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/beans-in-bowls-4224259/",
+    "match": "representative",
+    "note": "Flat lay of assorted grains and pulses in bowls (no split urad dal photo on Pexels)."
+  },
+  {
+    "slug": "usb-c-cable",
+    "imageUrl": "https://images.pexels.com/photos/3921711/pexels-photo-3921711.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/usb-c-cable-on-white-surface-3921711/",
+    "match": "exact",
+    "note": "USB-C cable on a white marble surface."
+  },
+  {
+    "slug": "watermelon",
+    "imageUrl": "https://images.pexels.com/photos/1313267/pexels-photo-1313267.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/watermelon-fruit-1313267/",
+    "match": "exact",
+    "note": "Whole green watermelon with water droplets on white."
+  },
+  {
+    "slug": "whole-wheat-atta",
+    "imageUrl": "https://images.pexels.com/photos/6287223/pexels-photo-6287223.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/paper-bag-of-wheat-flour-with-stainless-scoop-6287223/",
+    "match": "exact",
+    "note": "Wheat flour in a paper bag with a steel scoop."
+  },
+  {
+    "slug": "yelakki-banana",
+    "imageUrl": "https://images.pexels.com/photos/4399936/pexels-photo-4399936.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "source": "https://www.pexels.com/photo/bunch-of-banana-fruits-4399936/",
+    "match": "representative",
+    "note": "Close-up of a bunch of ripe yellow bananas (regular, not small yelakki)."
+  }
+]

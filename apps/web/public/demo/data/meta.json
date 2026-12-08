@@ -1,0 +1,15 @@
+{
+  "customer": {
+    "id": "31e135e7-4255-4ba0-86a3-59a81949125b",
+    "name": "Asha Kulkarni",
+    "phone": "+919900000010"
+  },
+  "shopId": "d6d2d981-19f0-4e40-a40c-7543bf59717b",
+  "warehouseId": "c051263f-6c49-44d0-91b4-440f1a682e1d",
+  "rider": {
+    "id": "e9cd738d-03d5-4d0d-bdb7-de1fbaa5c881",
+    "name": "Manjunath Talawar",
+    "phone": "+919900000040",
+    "vehicleNumber": "KA26 EB 4521"
+  }
+}
